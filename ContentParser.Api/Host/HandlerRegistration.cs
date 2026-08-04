@@ -6,6 +6,8 @@ internal static class HandlerRegistration
 {
     public static IServiceCollection AddFeatureHandlers(this IServiceCollection services)
     {
+        services.AddScoped<ParseContentHandler>();
+
         return services;
     }
 }
