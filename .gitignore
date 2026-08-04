@@ -1,0 +1,166 @@
+# Build results
+
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio build files
+
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+[Bb]uilds/
+artifacts/
+
+# .NET
+
+*.dll
+*.exe
+*.pdb
+*.cache
+*.deps.json
+*.runtimeconfig.dev.json
+*.runtimeconfig.prod.json
+
+# NuGet
+
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+.nuget/
+
+# JetBrains Rider
+
+.idea/
+*.sln.iml
+
+# VS Code
+
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Test results
+
+[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+coverage.json
+coverage.xml
+coverage.cobertura.xml
+
+# BenchmarkDotNet
+
+BenchmarkDotNet.Artifacts/
+
+# Publish output
+
+publish/
+[Pp]ublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# ASP.NET / local configuration
+
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# User secrets and sensitive files
+
+secrets.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Entity Framework
+
+*.db
+*.db-shm
+*.db-wal
+
+# Local databases
+
+*.mdf
+*.ldf
+*.ndf
+*.sqlite
+*.sqlite3
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+~$*
+
+# ReSharper
+
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# NCrunch
+
+*NCrunch**
+.*crunch*.local.xml
+nCrunchTemp_*/
+
+# StyleCop
+
+StyleCopReport.xml
+
+# SonarQube
+
+.sonarqube/
+
+# Azure Functions
+
+local.settings.json
+
+# Docker overrides
+
+docker-compose.override.yml
+
+# Generated files
+
+Generated/
+generated/
+
