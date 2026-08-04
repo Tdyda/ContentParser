@@ -6,4 +6,5 @@ builder.AddServices();
 
 var app = builder.Build();
 
+app.UsePipeline();
 app.Run();
