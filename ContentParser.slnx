@@ -1,0 +1,9 @@
+<Solution>
+    <Folder Name="/SolutionFolder/">
+        <File Path="README.md" />
+    </Folder>
+    <Project Path="ContentParser.Api/ContentParser.Api.csproj" />
+    <Project Path="ContentParser.Application/ContentParser.Application.csproj" />
+    <Project Path="ContentParser.Core/ContentParser.Core.csproj" />
+    <Project Path="ContentParser.Tests/ContentParser.Tests.csproj" />
+</Solution>
