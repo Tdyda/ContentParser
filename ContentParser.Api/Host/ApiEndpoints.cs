@@ -6,6 +6,8 @@ internal static class ApiEndpoints
 {
     internal static WebApplication MapApiEndpoints(this WebApplication app)
     {
+        app.MapParserEndpoints();
+
         return app;
     }
 }
